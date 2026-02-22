@@ -1,0 +1,4 @@
+Jahr,Monat,Definitiv,Erzeugung_Laufwerk_GWh,Erzeugung_Speicherwerk_GWh,Erzeugung_Kernkraftwerk_GWh,Erzeugung_andere_GWh,Erzeugung_Thermische_GWh,Erzeugung_Windkraft_GWh,Erzeugung_Photovoltaik_GWh,Landeserzeugung_GWh,Verbrauch_Speicherpumpen_GWh,Erzeugung_netto_GWh,Einfuhr_GWh,Ausfuhr_GWh,Landesverbrauch_GWh,Verluste_GWh,Endverbrauch_GWh
+2024,1,0,1100,900,1900,120,35,80,60,4195,120,4075,2100,2050,4125,145,3980
+2024,1,1,1110,910,1910,130,36,82,61,4239,121,4118,2090,2060,4148,148,4000
+2024,2,1,1005,850,1805,115,32,95,78,3980,118,3862,1980,2010,3832,132,3700

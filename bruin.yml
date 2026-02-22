@@ -1,0 +1,9 @@
+name: asgard_local_stack
+version: 1
+
+environments:
+  local:
+    default: true
+
+variables:
+  run_date: "{{ env.ASGARD_DEFAULT_RUN_DATE | default('2026-02-18') }}"

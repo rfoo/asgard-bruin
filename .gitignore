@@ -1,0 +1,29 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+
+# local data (keep folder structure)
+data/*
+!data/raw/
+data/raw/*
+!data/raw/.gitkeep
+!data/.gitkeep
+
+# metabase runtime
+metabase/metabase-data/*
+!metabase/metabase-data/.gitkeep
+
+# local env
+.env
+
+# duckdb artifacts
+*.duckdb.wal
+*.duckdb.tmp
+
+# runtime data must stay outside src package tree
+src/asgard/data/*
+
+# packaging artifacts
+src/asgard.egg-info/

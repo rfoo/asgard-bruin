@@ -1,0 +1,6 @@
+name: 00_extract_load
+schedule: manual
+steps:
+  - id: extract_rest_entities
+    type: python
+    command: ./scripts/run_extract_load.sh --run-date {{ run_date }}

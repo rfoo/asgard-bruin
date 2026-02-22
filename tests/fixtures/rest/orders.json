@@ -1,0 +1,30 @@
+[
+  {
+    "order_id": "o-001",
+    "customer_id": "c-001",
+    "order_status": "completed",
+    "order_created_at_utc": "2026-02-18T08:30:00Z",
+    "paid_at_utc": "2026-02-18T08:31:00Z",
+    "cancelled_at_utc": null,
+    "currency": "EUR",
+    "order_total_gross": 59.98,
+    "order_total_net": 50.40,
+    "order_total_tax": 9.58,
+    "shipping_country": "DE",
+    "channel": "web"
+  },
+  {
+    "order_id": "o-002",
+    "customer_id": "c-002",
+    "order_status": "pending",
+    "order_created_at_utc": "2026-02-18T09:30:00Z",
+    "paid_at_utc": null,
+    "cancelled_at_utc": null,
+    "currency": "EUR",
+    "order_total_gross": 19.99,
+    "order_total_net": 16.80,
+    "order_total_tax": 3.19,
+    "shipping_country": "US",
+    "channel": "app"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "order_id": "o-001",
+    "order_item_id": "oi-001",
+    "product_id": "p-001",
+    "quantity": 1,
+    "unit_price_gross": 19.99,
+    "unit_price_net": 16.80,
+    "discount_amount": 0.00,
+    "line_total_gross": 19.99,
+    "line_total_net": 16.80,
+    "tax_amount": 3.19
+  },
+  {
+    "order_id": "o-001",
+    "order_item_id": "oi-002",
+    "product_id": "p-002",
+    "quantity": 1,
+    "unit_price_gross": 39.99,
+    "unit_price_net": 33.60,
+    "discount_amount": 0.00,
+    "line_total_gross": 39.99,
+    "line_total_net": 33.60,
+    "tax_amount": 6.39
+  }
+]

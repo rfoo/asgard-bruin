@@ -1,0 +1,8 @@
+name: 90_checks
+schedule: manual
+depends_on:
+  - ../20_marts
+steps:
+  - id: run_checks
+    type: python
+    command: ./scripts/run_checks.sh

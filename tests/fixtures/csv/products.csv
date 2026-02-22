@@ -1,0 +1,3 @@
+product_id,sku,product_name,category,brand,currency,list_price
+p-001,SKU-001,Widget,Hardware,Asgard,EUR,19.99
+p-002,SKU-002,Gadget,Hardware,Asgard,EUR,39.99

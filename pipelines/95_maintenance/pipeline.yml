@@ -1,0 +1,6 @@
+name: 95_maintenance
+schedule: manual
+steps:
+  - id: ducklake_maintenance
+    type: python
+    command: ./scripts/run_ducklake_maintenance.sh

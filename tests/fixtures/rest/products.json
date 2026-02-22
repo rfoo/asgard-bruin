@@ -1,0 +1,20 @@
+[
+  {
+    "product_id": "p-001",
+    "sku": "SKU-001",
+    "product_name": "Widget",
+    "category": "Hardware",
+    "brand": "Asgard",
+    "currency": "EUR",
+    "list_price": 19.99
+  },
+  {
+    "product_id": "p-002",
+    "sku": "SKU-002",
+    "product_name": "Gadget",
+    "category": "Hardware",
+    "brand": "Asgard",
+    "currency": "EUR",
+    "list_price": 39.99
+  }
+]

@@ -1,0 +1,8 @@
+name: 10_staging
+schedule: manual
+depends_on:
+  - ../00_extract_load
+steps:
+  - id: build_staging
+    type: python
+    command: ./scripts/run_staging.sh --run-date {{ run_date }}

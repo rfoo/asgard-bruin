@@ -1,0 +1,22 @@
+[
+  {
+    "customer_id": "c-001",
+    "email": "Alice@example.com ",
+    "created_at_utc": "2026-02-01T10:00:00Z",
+    "updated_at_utc": "2026-02-18T08:00:00Z",
+    "country": "DE",
+    "language": "de",
+    "is_deleted": false,
+    "is_active": true
+  },
+  {
+    "customer_id": "c-002",
+    "email": "bob@example.com",
+    "created_at_utc": "2026-02-02T11:00:00Z",
+    "updated_at_utc": "2026-02-18T08:05:00Z",
+    "country": "US",
+    "language": "en",
+    "is_deleted": false,
+    "is_active": true
+  }
+]
